@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ck3n8dk77eu4s"
-path="res://.godot/imported/water-kingfisher-crop.webp-33d046666f33d8454040bb394ed45d06.ctex"
+uid="uid://detvx1ln8trq5"
+path="res://.godot/imported/water-lake-crop.webp-c834c09897172abc61a0a8a3f201a919.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/water-kingfisher-crop.webp"
-dest_files=["res://.godot/imported/water-kingfisher-crop.webp-33d046666f33d8454040bb394ed45d06.ctex"]
+source_file="res://assets/textures/bomba-crops/water-lake-crop.webp"
+dest_files=["res://.godot/imported/water-lake-crop.webp-c834c09897172abc61a0a8a3f201a919.ctex"]
 
 [params]
 

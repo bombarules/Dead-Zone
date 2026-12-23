@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cr30lxwwvcg78"
-path="res://.godot/imported/snow-crop.webp-f925a348ae17dc951ba6e7a17f5daaa3.ctex"
+uid="uid://bw1540q8vcyw6"
+path="res://.godot/imported/mountain-sky-crop.webp-2244b9fb6deab60cd681218fa369fd1f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/snow-crop.webp"
-dest_files=["res://.godot/imported/snow-crop.webp-f925a348ae17dc951ba6e7a17f5daaa3.ctex"]
+source_file="res://assets/textures/bomba-crops/mountain-sky-crop.webp"
+dest_files=["res://.godot/imported/mountain-sky-crop.webp-2244b9fb6deab60cd681218fa369fd1f.ctex"]
 
 [params]
 

@@ -1,7 +1,7 @@
 class_name Sfx
 extends Node
 
-# Sound: real recorded gunshots cut from Danny's own voice notes (his
+# Sound: real recorded gunshots cut from Bomba's own voice notes (his
 # gunshot recordings, not speech) live in assets/sfx/ and replace the
 # old procedural shot/boom. Everything else stays procedural. If a
 # sample file is missing, that sound falls back to its procedural
@@ -14,13 +14,13 @@ extends Node
 #                       peak-normalized
 #   smg-shot.wav      — punchy single cut short, voice note 2
 #                       32.15-32.42s, peak-normalized
-#   explosion-boom.wav — SUPPLEMENT from Danny's video (the voice notes
+#   explosion-boom.wav — SUPPLEMENT from Bomba's video (the voice notes
 #                       have no explosion sound): sustained burst
 #                       25.15-26.65s, slowed + lowpassed into a deep
 #                       rolling boom
 # No reload click was identifiable in the voice notes either (their
 # quiet sections are near-silence and mic noise, not handling clicks),
-# so reload stays procedural — Danny's instruction was "reload clicks
+# so reload stays procedural — Bomba's instruction was "reload clicks
 # if present". The earlier video-derived gunshots are superseded by the
 # voice-note cuts; the video remains the backup source only.
 # A small pool of players lets effects overlap.

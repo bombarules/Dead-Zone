@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpfv2ka8rjnb5"
-path="res://.godot/imported/foliage-crop.webp-e2eeb431f86b32ae0753bc3eb41aa4d7.ctex"
+uid="uid://d046djd5rap5h"
+path="res://.godot/imported/storm-sky-pano.webp-5514c322cdd5f19be58e6618b1f4bdcc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/foliage-crop.webp"
-dest_files=["res://.godot/imported/foliage-crop.webp-e2eeb431f86b32ae0753bc3eb41aa4d7.ctex"]
+source_file="res://assets/textures/bomba-crops/storm-sky-pano.webp"
+dest_files=["res://.godot/imported/storm-sky-pano.webp-5514c322cdd5f19be58e6618b1f4bdcc.ctex"]
 
 [params]
 

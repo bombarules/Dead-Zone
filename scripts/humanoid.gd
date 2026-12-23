@@ -366,11 +366,11 @@ static func veiny_skin_mat(base: Color) -> StandardMaterial3D:
 	# pores and fine hairs at close range.
 	return photo_mat(TEX_ARM_V, base.lerp(Color.WHITE, 0.35), 0.55, 0.0)
 
-const TEX_PALM := "res://assets/textures/danny-crops/palm-crop.webp"
-const TEX_HAND_BACK := "res://assets/textures/danny-crops/hand-back-crop.webp"
+const TEX_PALM := "res://assets/textures/bomba-crops/palm-crop.webp"
+const TEX_HAND_BACK := "res://assets/textures/bomba-crops/hand-back-crop.webp"
 
 # --- ONE-PIECE head skin ---------------------------------------------------
-# Danny's rule: "one piece real skin" — the face must be the head's OWN
+# Bomba's rule: "one piece real skin" — the face must be the head's OWN
 # skin, not a mask plate stuck on. The old curved plate (azimuth +-50 deg,
 # sitting proud of the skull) had a visible rim, and its edge showed a
 # second partial face on the side of the head — "it looks like he's
@@ -733,7 +733,7 @@ static func _merged_boxes(parent: Node, boxes: Array, material: Material) -> voi
 	parent.add_child(mi)
 
 # --- hands: palm + separate fingers with knuckles, not blobs --------------
-# Danny's bar (his hands photos): separate fingers with knuckle bulges
+# Bomba's bar (his hands photos): separate fingers with knuckle bulges
 # at the joints, a thumb set apart at an angle, veins and palm lines —
 # never a smooth mitten. Fingers are built incrementally along their
 # curl direction so the segments join at the joints; each joint gets a
@@ -789,7 +789,7 @@ static func _build_hand(elbow: Node, s: float, skin_mat: Material, palm_mat: Mat
 	_merged_boxes(elbow, finger_boxes, skin_mat)
 
 # --- feet: heel + foot body + toe, not squares or flat wedges ------------
-# Danny's bar ("nobody has square feet"): a foot has a heel block at
+# Bomba's bar ("nobody has square feet"): a foot has a heel block at
 # the back, a foot body, a narrower rounded toe at the front and a sole
 # strip — one merged mesh, same bottom height as the old boot so every
 # character still stands on the floor exactly as before.
@@ -812,7 +812,7 @@ static func _build_foot(knee: Node, s: float, boot_mat: Material, dark_mat: Mate
 # (visible=false on the parent hides the whole subtree, so they cost
 # no draw calls) — they set the body's proportions and joints. They
 # are NEVER shown in play: no anatomy mode, no visible wounds showing
-# bone or muscle (Danny's correction). Coordinates
+# bone or muscle (Bomba's correction). Coordinates
 # match build()'s limbs exactly (same hip/shoulder heights, same
 # segment lengths), so bones sit inside the muscles they shape.
 static func _build_hand_bones(parent: Node, s: float, bone_m: Material, x: float, palm_y: float, mirror: float) -> void:
@@ -1202,7 +1202,7 @@ static func build(spec: Dictionary) -> Dictionary:
 	var bone_m := bone_mat()
 	var mus_m := muscle_mat(skin_col * 0.85 if zombie else Color(1.0, 0.95, 0.95))
 	# NO anatomy mode: skeleton + muscle are hidden internal structure
-	# only (Danny's correction — the anatomy pictures were an example
+	# only (Bomba's correction — the anatomy pictures were an example
 	# of what is UNDERNEATH the skin, never to be shown). Any spec
 	# asking for anatomy gets a normal clothed body instead.
 	var skel := _build_skeleton(root, s, bulk, bone_m, spec.get("eye_color", Color(0.25, 0.18, 0.12)), zombie)
@@ -1400,7 +1400,7 @@ static func build(spec: Dictionary) -> Dictionary:
 			# Tapered forearm (elbow wider than wrist), no bulge.
 			_cyl2(elbow, 0.050 * s * bulk, 0.040 * s * bulk, 0.28 * s, Vector3(0, -0.14 * s, 0), jacket_mat)
 		# Real hand, not a mitten: palm + separate fingers with knuckles
-		# + a thumb set apart (Danny's hands photos). Bare hands: palm
+		# + a thumb set apart (Bomba's hands photos). Bare hands: palm
 		# lines on the palm (his palm-line photo), veins/knuckles on the
 		# fingers (his veiny hand-back photo); hazmat gloves: grey
 		# rubber fingers, no palm lines.
@@ -1491,14 +1491,14 @@ static func _build_weapon(gun: Node3D, kind: String, metal_mat: Material, dark_m
 			var gauge_face := _cyl(gun, 0.025, 0.005, Vector3(0, 0.115, 0.20), mat(Color(0.9, 0.9, 0.85), 0.6, 0.0))
 			var brake := _cyl(gun, 0.055, 0.12, Vector3(0, 0.02, 0.60), gun_dark)
 			brake.rotation.x = PI / 2.0
-			# Wood furniture (Danny's wood-stock references): the
+			# Wood furniture (Bomba's wood-stock references): the
 			# improvised gun's buttstock and grip are wood, not cloth.
 			# Slightly larger than the common stock/grip so they cover them.
 			var wood_mat := photo_mat(TEX_WOOD, Color(1.0, 1.0, 1.0), 0.6, 0.0)
 			_box(gun, Vector3(0.075, 0.105, 0.19), Vector3(0, -0.01, -0.30), wood_mat)
 			_box(gun, Vector3(0.055, 0.075, 0.065), Vector3(0, -0.06, 0.0), wood_mat)
 		"shotgun":
-			# Danny's tactical reference: black pump shotgun, pistol-grip
+			# Bomba's tactical reference: black pump shotgun, pistol-grip
 			# stock, vented barrel shroud, ghost-ring sights, extended
 			# magazine tube nearly to the muzzle, slotted muzzle brake.
 			# NOT a plain tube and NOT the old twin barrels.
@@ -1532,7 +1532,7 @@ static func _build_weapon(gun: Node3D, kind: String, metal_mat: Material, dark_m
 			gun.add_child(ring)
 			_box(gun, Vector3(0.02, 0.06, 0.02), Vector3(0, 0.09, 0.62), metal_mat)
 		"smg":
-			# Danny's tan SMG reference: flat-dark-earth finish, curved
+			# Bomba's tan SMG reference: flat-dark-earth finish, curved
 			# magazine, vertical foregrip, top rail, short barrel, black
 			# grip and furniture. The tan receiver box is slightly larger
 			# than the common receiver so it covers it.
@@ -1543,7 +1543,7 @@ static func _build_weapon(gun: Node3D, kind: String, metal_mat: Material, dark_m
 			var cmag := _box(gun, Vector3(0.05, 0.20, 0.09), Vector3(0, -0.14, 0.04), grip_mat)
 			cmag.rotation.x = 0.25
 			_box(gun, Vector3(0.08, 0.03, 0.20), Vector3(0, 0.075, 0.08), metal_mat) # top rail
-			# Red-dot sight on the rail (Danny's red-dot pistol photo
+			# Red-dot sight on the rail (Bomba's red-dot pistol photo
 			# shows the sight type; the SMG carries one here).
 			_box(gun, Vector3(0.032, 0.035, 0.05), Vector3(0, 0.108, 0.10), dark_mat)
 			_box(gun, Vector3(0.012, 0.012, 0.006), Vector3(0, 0.108, 0.072), mat(Color(0.1, 0.0, 0.0), 0.4, 0.0, Color(0, 0, 0), 0.0, Color(1.0, 0.1, 0.05), 2.0))
@@ -1552,7 +1552,7 @@ static func _build_weapon(gun: Node3D, kind: String, metal_mat: Material, dark_m
 			_box(gun, Vector3(0.06, 0.09, 0.14), Vector3(0, -0.02, -0.30), grip_mat) # skeleton stock
 		_:
 			# M16-style rifle: carry handle, curved magazine, front sight
-			# post, handguard, muzzle brake — Danny's rifle photo.
+			# post, handguard, muzzle brake — Bomba's rifle photo.
 			var b4 := _cyl(gun, 0.035, 0.44, Vector3(0, 0.02, 0.43), metal_mat)
 			b4.rotation.x = PI / 2.0
 			var rmag := _box(gun, Vector3(0.06, 0.16, 0.10), Vector3(0, -0.12, 0.02), grip_mat)

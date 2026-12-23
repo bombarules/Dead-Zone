@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://htnvao5m3dj7"
-path="res://.godot/imported/rock-lake-crop.webp-86e98d0ac308befb8081d4a7b7958f82.ctex"
+uid="uid://x4y2fxevp75f"
+path="res://.godot/imported/rust-parts-crop.webp-e089887b56420fc8864d26a8a421b748.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/rock-lake-crop.webp"
-dest_files=["res://.godot/imported/rock-lake-crop.webp-86e98d0ac308befb8081d4a7b7958f82.ctex"]
+source_file="res://assets/textures/bomba-crops/rust-parts-crop.webp"
+dest_files=["res://.godot/imported/rust-parts-crop.webp-e089887b56420fc8864d26a8a421b748.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dkq25vsk4iadf"
-path="res://.godot/imported/pine-forest-crop.webp-9fe3cbc9188a8ace5ffed57f091fb96f.ctex"
+uid="uid://bpfv2ka8rjnb5"
+path="res://.godot/imported/foliage-crop.webp-f844a93b875289e74c28fa5484ea6ada.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/pine-forest-crop.webp"
-dest_files=["res://.godot/imported/pine-forest-crop.webp-9fe3cbc9188a8ace5ffed57f091fb96f.ctex"]
+source_file="res://assets/textures/bomba-crops/foliage-crop.webp"
+dest_files=["res://.godot/imported/foliage-crop.webp-f844a93b875289e74c28fa5484ea6ada.ctex"]
 
 [params]
 

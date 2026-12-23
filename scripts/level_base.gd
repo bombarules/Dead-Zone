@@ -11,7 +11,7 @@ extends Node3D
 # photo fails to load, so a missing file never breaks the level.
 const TEX_CONCRETE := "res://assets/textures/media-generation-concrete-wall-texture-0-ba314e59-a43f-4b7f-a7b7-6dbc5ca53119.webp"
 const TEX_RUST := "res://assets/textures/media-generation-rusted-car-texture-0-0e20dbdc-aedb-4cbd-96af-1f893241d2ea.webp"
-const TEX_RUST_PARTS := "res://assets/textures/danny-crops/rust-parts-crop.webp"
+const TEX_RUST_PARTS := "res://assets/textures/bomba-crops/rust-parts-crop.webp"
 
 static var _photo_cache: Dictionary = {}
 
@@ -28,11 +28,11 @@ static func photo_or(path: String, fallback: Texture2D) -> Texture2D:
 
 var current_room: int = 1
 
-# --- wreckage piles (Danny's scrap standard) -------------------------------
+# --- wreckage piles (Bomba's scrap standard) -------------------------------
 # The old debris was clean geometric chunks. A real scrap pile is dense
 # and tangled: a crushed car body, twisted panels, cable loops, and
 # recognizable rusted mechanical parts — a ribbed motor, a toothed gear,
-# a rotor, housings — every piece a distinct shape, all rusted (Danny's
+# a rotor, housings — every piece a distinct shape, all rusted (Bomba's
 # two scrap photos). build_wreckage_pile fills one pile node with those
 # pieces; the caller adds one low, wide collision box so the pile stays
 # an obstacle without any wedge gaps. Visual only besides that box.

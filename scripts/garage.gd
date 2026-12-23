@@ -28,8 +28,8 @@ var _rings: Array = []
 var _frame: int = 0
 var _wade_t: float = 0.0
 
-const TEX_WATER := "res://assets/textures/danny-crops/water-kingfisher-crop.webp"
-const TEX_FRAMED := "res://assets/textures/danny-crops/lake-framed.webp"
+const TEX_WATER := "res://assets/textures/bomba-crops/water-kingfisher-crop.webp"
+const TEX_FRAMED := "res://assets/textures/bomba-crops/lake-framed.webp"
 
 var spawn_points: Array[Vector3] = []
 
@@ -339,7 +339,7 @@ func _add_car(pos: Vector3, rot_y: float, kind: String, rust_mat: Material, tilt
 		cabin_size = Vector3(1.7, 0.5, 2.6)
 		cabin_pos = Vector3(0, 0.9, -0.3)
 		col_size = Vector3(2.0, 1.4, 5.1)
-	# Real car shapes under the rust (Danny's sports/classic/rusted-
+	# Real car shapes under the rust (Bomba's sports/classic/rusted-
 	# classic photos): a sedan profile — lower body, sloping hood and
 	# trunk, cabin with SLOPED windshield and rear glass, bumpers,
 	# grille, mirrors, headlights and taillights, detailed wheels.
@@ -598,7 +598,7 @@ func _build_cars() -> void:
 	# Spots are the picture's: sedans, vans and a wagon, half-submerged at
 	# angles all over the flooded floor, one on the central ramp, two up
 	# on the mezzanine. Aged paint breaking into rust spots and peeling
-	# (Danny's rusted classic): the rust photo with faded paint tints
+	# (Bomba's rusted classic): the rust photo with faded paint tints
 	# — faded teal, green, blue, red-brown, grey — NOT uniform rust.
 	# Paint sheen (metallic 0.35, roughness 0.5) so cars catch the amber
 	# and red emergency light like the night taxi under street lights.
@@ -758,7 +758,7 @@ func _build_slope_wedges() -> void:
 	add_child(stair_wedge)
 
 func _build_debris(mat: Material, parts_mat: Material, dark_mat: Material) -> void:
-	# Scrap-pile standard (Danny's two scrap photos): dense tangled
+	# Scrap-pile standard (Bomba's two scrap photos): dense tangled
 	# wreckage, not clean chunks. 12 piles scattered like the old
 	# chunks (same seed area), each a crushed car body + twisted panels
 	# + cables + rusted motor, gear and rotor, on one low wide
@@ -838,10 +838,10 @@ func _build_debris(mat: Material, parts_mat: Material, dark_mat: Material) -> vo
 		cap.rotation.z = 0.15
 
 func _build_water() -> void:
-	# Kingfisher water (Danny's photos): moving ripples, reflections,
+	# Kingfisher water (Bomba's photos): moving ripples, reflections,
 	# sparkle, murky depth — plus the RTX-on look: a planar reflection
 	# (see _build_reflection below) sampled through the ripple
-	# distortion, and Danny's own kingfisher splash photo as a detail
+	# distortion, and Bomba's own kingfisher splash photo as a detail
 	# layer. Murk blotches fake the depth you can almost see into;
 	# honestly, that is a pattern, not true depth (no depth texture).
 	var shader := Shader.new()
@@ -949,7 +949,7 @@ func _build_reflection_probe() -> void:
 
 func _build_framed_photo() -> void:
 	# A survivor's keepsake, hung framed on the north wall under the
-	# mezzanine: Danny's whole lake photo, framed — a legitimate use
+	# mezzanine: Bomba's whole lake photo, framed — a legitimate use
 	# of a whole photo (it hangs AS a photo, it is not a material).
 	var tex := photo_or(TEX_FRAMED, null)
 	if tex == null:

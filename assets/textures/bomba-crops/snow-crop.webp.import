@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkat6ld3vs875"
-path="res://.godot/imported/rock-crop.webp-b1e83240e03dfeccfae553bc71cb1fae.ctex"
+uid="uid://cr30lxwwvcg78"
+path="res://.godot/imported/snow-crop.webp-311c0fde1d60293c450102e7755beaa6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/rock-crop.webp"
-dest_files=["res://.godot/imported/rock-crop.webp-b1e83240e03dfeccfae553bc71cb1fae.ctex"]
+source_file="res://assets/textures/bomba-crops/snow-crop.webp"
+dest_files=["res://.godot/imported/snow-crop.webp-311c0fde1d60293c450102e7755beaa6.ctex"]
 
 [params]
 

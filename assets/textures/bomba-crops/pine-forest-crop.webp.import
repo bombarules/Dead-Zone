@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://uqcloapll1kd"
-path="res://.godot/imported/hand-back-crop.webp-dc2b0e929a99b083882c5303fe6960b5.ctex"
+uid="uid://dkq25vsk4iadf"
+path="res://.godot/imported/pine-forest-crop.webp-367cf2c5e3752a9af85e4c0e3a084237.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/hand-back-crop.webp"
-dest_files=["res://.godot/imported/hand-back-crop.webp-dc2b0e929a99b083882c5303fe6960b5.ctex"]
+source_file="res://assets/textures/bomba-crops/pine-forest-crop.webp"
+dest_files=["res://.godot/imported/pine-forest-crop.webp-367cf2c5e3752a9af85e4c0e3a084237.ctex"]
 
 [params]
 

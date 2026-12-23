@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bw1540q8vcyw6"
-path="res://.godot/imported/mountain-sky-crop.webp-988f2594462a9eafeaeeeb4ed3fd6ee5.ctex"
+uid="uid://4hg0seauveml"
+path="res://.godot/imported/lake-framed.webp-d0ab75d9dd4b06717bd9ee497c378b15.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/mountain-sky-crop.webp"
-dest_files=["res://.godot/imported/mountain-sky-crop.webp-988f2594462a9eafeaeeeb4ed3fd6ee5.ctex"]
+source_file="res://assets/textures/bomba-crops/lake-framed.webp"
+dest_files=["res://.godot/imported/lake-framed.webp-d0ab75d9dd4b06717bd9ee497c378b15.ctex"]
 
 [params]
 

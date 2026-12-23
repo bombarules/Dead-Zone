@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bmkdfqwf8lrg0"
-path="res://.godot/imported/foliage-cluster-alpha.webp-a9b5e2859fd8eb764d009667cd092ba1.ctex"
+uid="uid://bkat6ld3vs875"
+path="res://.godot/imported/rock-crop.webp-a89ac9df6e354ca75c581d1f8fa5e823.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/foliage-cluster-alpha.webp"
-dest_files=["res://.godot/imported/foliage-cluster-alpha.webp-a9b5e2859fd8eb764d009667cd092ba1.ctex"]
+source_file="res://assets/textures/bomba-crops/rock-crop.webp"
+dest_files=["res://.godot/imported/rock-crop.webp-a89ac9df6e354ca75c581d1f8fa5e823.ctex"]
 
 [params]
 

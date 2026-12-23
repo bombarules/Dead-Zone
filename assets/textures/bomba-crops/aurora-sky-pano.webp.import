@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d046djd5rap5h"
-path="res://.godot/imported/storm-sky-pano.webp-61da1b1306766d9da448aa5f0826fcfd.ctex"
+uid="uid://xljv7f6b767x"
+path="res://.godot/imported/aurora-sky-pano.webp-6848e36daa316d2d739f929b79e91040.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/storm-sky-pano.webp"
-dest_files=["res://.godot/imported/storm-sky-pano.webp-61da1b1306766d9da448aa5f0826fcfd.ctex"]
+source_file="res://assets/textures/bomba-crops/aurora-sky-pano.webp"
+dest_files=["res://.godot/imported/aurora-sky-pano.webp-6848e36daa316d2d739f929b79e91040.ctex"]
 
 [params]
 

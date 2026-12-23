@@ -295,7 +295,7 @@ func _build_beams(rust: Material) -> void:
 		_add_box(Vector3(0.4, 0.4, rng.randf_range(2.5, 4.5)), pos, rust, false, rng.randf_range(0, TAU))
 
 func _build_debris(rust: Material, parts_mat: Material, dark_mat: Material) -> void:
-	# Scrap-pile standard (Danny's two scrap photos): dense tangled
+	# Scrap-pile standard (Bomba's two scrap photos): dense tangled
 	# wreckage — crushed bodies, twisted panels, cables, rusted motors,
 	# gears and rotors — instead of the old clean rubble chunks.
 	# Visual only, like the old chunks, so nothing becomes a wedge spot

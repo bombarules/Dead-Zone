@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcqr3w4hulf5d"
-path="res://.godot/imported/palm-crop.webp-68dbe686e1c0afece6700bbe9199a17b.ctex"
+uid="uid://htnvao5m3dj7"
+path="res://.godot/imported/rock-lake-crop.webp-df34e63600d51d4451f6f4693129ba6b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/palm-crop.webp"
-dest_files=["res://.godot/imported/palm-crop.webp-68dbe686e1c0afece6700bbe9199a17b.ctex"]
+source_file="res://assets/textures/bomba-crops/rock-lake-crop.webp"
+dest_files=["res://.godot/imported/rock-lake-crop.webp-df34e63600d51d4451f6f4693129ba6b.ctex"]
 
 [params]
 

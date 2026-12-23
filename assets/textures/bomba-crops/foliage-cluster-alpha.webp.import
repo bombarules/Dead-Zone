@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://detvx1ln8trq5"
-path="res://.godot/imported/water-lake-crop.webp-765ca3bb64311c5aebea95b520d9eed1.ctex"
+uid="uid://bmkdfqwf8lrg0"
+path="res://.godot/imported/foliage-cluster-alpha.webp-e2915758a0151c862c35ccc41ea70782.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/danny-crops/water-lake-crop.webp"
-dest_files=["res://.godot/imported/water-lake-crop.webp-765ca3bb64311c5aebea95b520d9eed1.ctex"]
+source_file="res://assets/textures/bomba-crops/foliage-cluster-alpha.webp"
+dest_files=["res://.godot/imported/foliage-cluster-alpha.webp-e2915758a0151c862c35ccc41ea70782.ctex"]
 
 [params]
 

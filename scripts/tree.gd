@@ -4,7 +4,7 @@ extends RefCounted
 # Reusable photographic tree for outdoor locations. Built for the future
 # overpass — it is NOT placed in the garage or factory flow.
 #
-# Danny's bar (his windswept coastal tree photo): a thin trunk with
+# Bomba's bar (his windswept coastal tree photo): a thin trunk with
 # natural bends, an irregular wind-shaped crown, fine needle-like
 # foliage you can almost see through — nothing symmetrical, nothing
 # cone-shaped or blob-shaped. So this is NOT a straight trunk with
@@ -12,14 +12,14 @@ extends RefCounted
 # further and further downwind, the branches are sparse and mostly on
 # the downwind side, and the crown is small flattened needle tufts with
 # GAPS between them (sky shows through), swept sideways, each a
-# different size. The crown texture is Danny's own tree photo cropped
+# different size. The crown texture is Bomba's own tree photo cropped
 # to its needle foliage, with the generated wind-blown needle texture
 # as variation on some tufts.
 const TEX_BARK := "res://assets/textures/media-generation-tree-bark-texture-0-e71d5dbf-59a8-409c-a97a-3e4a3b4b22e2.webp"
 const TEX_NEEDLE := "res://assets/textures/media-generation-windswept-needle-foliage-textu-0-06abbb0c-476e-4ea3-ae69-074c2db34bac.webp"
-const TEX_CROWN := "res://assets/textures/danny-crops/foliage-crop.webp"
+const TEX_CROWN := "res://assets/textures/bomba-crops/foliage-crop.webp"
 
-const TEX_CLUSTER := "res://assets/textures/danny-crops/foliage-cluster-alpha.webp"
+const TEX_CLUSTER := "res://assets/textures/bomba-crops/foliage-cluster-alpha.webp"
 
 static var _cache: Dictionary = {}
 
@@ -102,7 +102,7 @@ static func build(height: float = 6.0, seed_val: int = 0) -> Node3D:
 		br.rotation.y = rng.randf_range(0, TAU)
 		root.add_child(br)
 	# Crown: crossed alpha-cutout clusters — the photo's OWN wind-shaped
-	# crown silhouette (Danny's coastal tree, sky cut out in PIL, 24%
+	# crown silhouette (Bomba's coastal tree, sky cut out in PIL, 24%
 	# opaque so real gaps show through), three planes crossed at 60°
 	# per cluster so it reads as foliage mass from every angle and
 	# never as a sphere, disc or blob. The silhouette is the photo's,

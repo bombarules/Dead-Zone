@@ -121,7 +121,7 @@ not the 2D pictures, so pixel-perfect identity is impossible.
 
 ## Character-realism pass — the Nano Banana hyper-realism bar (done, verified 2026-10-28)
 
-Every character now holds to the hyper-realistic portrait bar Danny set
+Every character now holds to the hyper-realistic portrait bar Bomba set
 with two prompts (the character prompt + the Ultra-Realistic Face
 Prompt, used together) plus a macro-detail criterion from four
 close-up references (bee-face macro, compound-eye zoom, a photorealistic
@@ -254,7 +254,7 @@ portrait mode was added).
 The face method applied to the whole game: baked photographic textures
 (in `assets/textures/`, WebP, with Godot `.import` files) on bodies,
 limbs, heads, hats, weapons, cars, walls, sky and trees — the same
-standard as the faces ("it looks amazing" is the bar Danny set).
+standard as the faces ("it looks amazing" is the bar Bomba set).
 
 - **Bodies + limbs (`scripts/humanoid.gd`).** Forearms, hands and all
   bare skin use the veiny-forearm photograph (rotated 90° so the veins
@@ -344,10 +344,10 @@ stays a cylinder. Staged shots: arm `/tmp/arm-veins.png`, weapon
 
 ## Whole-game pass, second batch (done, verified 2026-10-28)
 
-Everything Danny added after the first batch, same photo-real method:
+Everything Bomba added after the first batch, same photo-real method:
 
 - **One-piece real skin (no-mask rule).** The old curved face plates
-  read as a mask stuck on the head (Danny circled the doubled face
+  read as a mask stuck on the head (Bomba circled the doubled face
   on the head's side). Heads are now ONE continuous photographic
   skin: a full head sphere (azimuth −180..+180) UV-mapped to a
   patched face photo whose outer strips were replaced with
@@ -363,10 +363,10 @@ Everything Danny added after the first batch, same photo-real method:
   merged-box hands (palm + four fingers with proximal/knuckle/
   middle/knuckle/distal segments + thumb, mirrored per arm) and
   feet (ankle/heel/foot-body/toe + sole, toe-out pivot), skinned
-  with the veiny photographic skin, built against Danny's weathered
+  with the veiny photographic skin, built against Bomba's weathered
   hands photos (knuckles, veins, palm lines, wrinkles). No more
   blob hands or square wedge feet, on heroes or Bombies.
-- **Windswept trees (`scripts/tree.gd`).** Built to Danny's coastal
+- **Windswept trees (`scripts/tree.gd`).** Built to Bomba's coastal
   tree photo: thin bent trunk, sparse branches, and a crown of
   crossed alpha-cutout planes using the photo's OWN crown
   silhouette (sky cut out in PIL, 24% opaque so real gaps show
@@ -395,8 +395,8 @@ Everything Danny added after the first batch, same photo-real method:
   rotor). The first staged shot read as a flat printed panel, so
   the piles were re-heaped (tilted slabs, ~0.9 m silhouette) and
   the big panels switched to the generated rust surface, with
-  Danny's scrap-part crop kept for the small parts.
-- **Storm + aurora skies.** Danny's clean storm-sea and aurora
+  Bomba's scrap-part crop kept for the small parts.
+- **Storm + aurora skies.** Bomba's clean storm-sea and aurora
   photos as panoramas. Two gotchas found by screenshot: the
   mirror-wrap made the aurora a symmetric tent (rebuilt as a
   single asymmetric curtain), and the staged sky camera faces pano
@@ -419,14 +419,14 @@ Everything Danny added after the first batch, same photo-real method:
   back and yawed so side details read instead of one big receiver
   box; the neon accent block was darkened. No sidearm exists in
   the game, so that part of the standard has nothing to apply to.
-- **Sound from Danny's own recordings.** Gunshots cut from his
+- **Sound from Bomba's own recordings.** Gunshots cut from his
   two voice notes (his gunshot recordings, not speech) — rifle
   15.39–15.80 s, shotgun 33.68–34.35 s (lowpassed for depth), SMG
   32.15–32.42 s of voice note 2, all peak-normalized — replacing
   the earlier video cuts as the primary source. The explosion
   boom stays a video-cut supplement (the voice notes have no
   explosion). No reload click exists in either recording, so
-  reload stays procedural. Audible judging happens on Danny's
+  reload stays procedural. Audible judging happens on Bomba's
   machine: this VM has only a dummy audio driver, so the run
   verifies sample loads and triggers, not sound quality.
 - **Framed photo.** One whole clean lake photo hangs framed on
@@ -529,3 +529,8 @@ bash tests/autopilot/run.sh
 | V | First / third person |
 | F | Flashlight |
 | Esc | Release mouse |
+
+## Credits
+
+Made by Bomba. Creator: "Bomba".
+Contact: freechugs@gmail.com

@@ -554,7 +554,7 @@ func _setup_tree_shot() -> void:
 
 func _setup_head_side_shot() -> void:
 	# One-piece-skin gate, side view: the veteran in profile from -X —
-	# his LEFT side, the side Danny circled. The head must read as one
+	# his LEFT side, the side Bomba circled. The head must read as one
 	# real head, not a mask: no plate rim, no seam, no doubled face.
 	# Same warm fill + red rim rig as the front head shot.
 	hud.visible = false
@@ -673,7 +673,7 @@ func _setup_bombie_back2_shot() -> void:
 func _setup_hands_shot() -> void:
 	# Hands gate: a shambler stands still, arms out in front, camera
 	# close on one hand — separate fingers with knuckles, palm lines,
-	# veins and wrinkles must read against Danny's hands photos.
+	# veins and wrinkles must read against Bomba's hands photos.
 	hud.visible = false
 	player.global_position = Vector3(0, 0.1, 14)
 	player.rotation.y = 0.0
@@ -746,7 +746,7 @@ func _setup_wreckage_shot() -> void:
 		rust.roughness = 0.8
 		rust.metallic = 0.15
 		var parts := StandardMaterial3D.new()
-		parts.albedo_texture = load("res://assets/textures/danny-crops/rust-parts-crop.webp")
+		parts.albedo_texture = load("res://assets/textures/bomba-crops/rust-parts-crop.webp")
 		parts.roughness = 0.8
 		parts.metallic = 0.15
 		var dark := StandardMaterial3D.new()
@@ -767,9 +767,9 @@ func _setup_wreckage_shot() -> void:
 	add_child(fill)
 
 func _setup_sky_storm_shot() -> void:
-	# Storm-sky panorama (Danny's clean storm-sea photo, mirror-wrapped):
+	# Storm-sky panorama (Bomba's clean storm-sea photo, mirror-wrapped):
 	# same above-roof camera as the overcast sky shot.
-	_set_sky_texture("res://assets/textures/danny-crops/storm-sky-pano.webp")
+	_set_sky_texture("res://assets/textures/bomba-crops/storm-sky-pano.webp")
 	hud.visible = false
 	player.global_position = Vector3(0, 0.1, 14)
 	player.rotation.y = 0.0
@@ -777,9 +777,9 @@ func _setup_sky_storm_shot() -> void:
 	player.set_showcase_camera(Vector3(0, 8.0, 14), Vector3(0, 12.0, -30))
 
 func _setup_sky_aurora_shot() -> void:
-	# Aurora-sky panorama (Danny's clean aurora photo, mirror-wrapped):
+	# Aurora-sky panorama (Bomba's clean aurora photo, mirror-wrapped):
 	# same above-roof camera as the overcast sky shot.
-	_set_sky_texture("res://assets/textures/danny-crops/aurora-sky-pano.webp")
+	_set_sky_texture("res://assets/textures/bomba-crops/aurora-sky-pano.webp")
 	hud.visible = false
 	player.global_position = Vector3(0, 0.1, 14)
 	player.rotation.y = 0.0
